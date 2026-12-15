@@ -1,6 +1,6 @@
 ---
 name: draw-architecture
-description: Create or revise software architecture, deployment, runtime, integration, and workflow diagrams for any project as SVG or draw.io. Use for diagrams with direct or right-angle routes, grouped boundaries, and AWS4 icons, or to refresh AWS icons while preserving existing artwork.
+description: Create or revise architecture, deployment, and workflow diagrams in SVG or draw.io. Use for clean layouts, AWS4 icons, and icon updates that preserve existing artwork.
 ---
 
 # Draw architecture diagrams
