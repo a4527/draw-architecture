@@ -1,0 +1,74 @@
+{
+  "0114682cb94f17cba0ed87f83db32ae3fbf292dd1ffc603291beeab16d71866a": [
+    "s3",
+    "#3F8624"
+  ],
+  "0ecb2c0328eb21ac2b8fc3b82e55cd23f6dd2d9b128725426fc9203341e4d472": [
+    "secrets_manager",
+    "#DD344C"
+  ],
+  "2aa453df65a005e6f88458dff144c5112e8f31c398b88b8003065b9093a8605b": [
+    "bedrock",
+    "#01A88D"
+  ],
+  "2adbed1a87ec0683916bacb9cea292f3a89a19cb49f94dd68a3084e1f454bc56": [
+    "cloudformation",
+    "#E7157B"
+  ],
+  "3e53d5a8c54c36e6a05c22e0bda70fc7a18507793da38599fce9729de3441b24": [
+    "cloudtrail",
+    "#E7157B"
+  ],
+  "3e9b851756528541256b18033dbba4ac0590fcda94e82c5e06bf8f0b52ed7b9b": [
+    "sqs",
+    "#E7157B"
+  ],
+  "4c2b5714617747ead8055e4f8e226d25e3493272a69fd943899b16781b87bda3": [
+    "queue",
+    "#E7157B"
+  ],
+  "4ca2a6b047c44f0c33406fa3c967c653521e0cafcc2866ebda45c6d15e031bfe": [
+    "dynamodb",
+    "#C925D1"
+  ],
+  "50e87715c618482339055b7909bc3bb909e0d7a1756f0afcaff1fdb77f3574c0": [
+    "eventbridge",
+    "#E7157B"
+  ],
+  "6f0c6475e631f6b9445b1f8fccfcbe0d0b5f38a4ced1b6b80b2467bf07953912": [
+    "role",
+    "#DD344C"
+  ],
+  "7230bee11aa7ff29ae52af0b551363d245a7ffc6d51f8017b736fd2d919d24c1": [
+    "rds",
+    "#C925D1"
+  ],
+  "85e4346ff335a07ab5654aa341cd891dd5bea5dcc6f6530003f669d5792c93ea": [
+    "cloudwatch_2",
+    "#E7157B"
+  ],
+  "9b2127d820c11369958e051ae696183a96619195c2d8ee76857ec93632652244": [
+    "lambda",
+    "#ED7100"
+  ],
+  "bc84d34dadad49c1db90da0923a1528205257f58de1dccef8839e49736837fe3": [
+    "ec2",
+    "#ED7100"
+  ],
+  "bcfd0e94ddc246d702a012ec8e2fd1c5f22c69cf449b8de179695b2fa109d713": [
+    "identity_and_access_management",
+    "#DD344C"
+  ],
+  "d7be80f878448580e7ac9e172535206dd5635a13cba473da0ab3e698ea1276e2": [
+    "api_gateway",
+    "#E7157B"
+  ],
+  "ebd2c59c1921aef6d61ea257da87bb49a754322125bfada5b0302b6c56a108aa": [
+    "cognito",
+    "#DD344C"
+  ],
+  "f0d377dcb6b02fb9ff22d8fc5c19e3e13ea904cb9c6bf169578efa9742ed69a8": [
+    "application_load_balancer",
+    "#8C4FFF"
+  ]
+}
